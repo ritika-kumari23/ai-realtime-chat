@@ -110,13 +110,13 @@ RAZORPAY_KEY_SECRET=your_razorpay_secret
 ### AI Suggestion
 
 ```http
-POST /api/suggest
+POST /api/ai/suggest
 ```
 
 ### Create Payment Order
 
 ```http
-POST /api/create-order
+POST /api/ai/create-order
 ```
 
 ## Gemini AI Integration Note
